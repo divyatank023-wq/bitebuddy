@@ -1,0 +1,8 @@
+[
+  {"id":1,"name":"Margherita Melt","restaurant":"Little Oven Co.","category":"Pizza · Italian","priceINR":249,"rating":4.9,"eta":"25–30 min","diet":"vegetarian","flavors":["cheesy","comforting"],"tags":["pizza","vegetarian","cheese"]},
+  {"id":2,"name":"Smash & Sizzle","restaurant":"The Bun Club","category":"Burger · American","priceINR":189,"rating":4.8,"eta":"20–25 min","diet":"non-vegetarian","flavors":["savory","spicy"],"tags":["burger","nonveg","spicy"]},
+  {"id":3,"name":"Paneer Tikka Bowl","restaurant":"Masala House","category":"North Indian · Veg","priceINR":210,"rating":4.9,"eta":"25–35 min","diet":"vegetarian","flavors":["spiced","comforting"],"tags":["indian","vegetarian","paneer","spicy"]},
+  {"id":4,"name":"Chilli Garlic Noodles","restaurant":"Wok This Way","category":"Asian · Noodles","priceINR":175,"rating":4.7,"eta":"20–30 min","diet":"vegetarian","flavors":["spicy","savory"],"tags":["noodles","vegetarian","spicy"]},
+  {"id":5,"name":"Green Goddess Bowl","restaurant":"Good Greens","category":"Fresh · Healthy","priceINR":199,"rating":4.8,"eta":"15–25 min","diet":"vegetarian","flavors":["fresh","light"],"tags":["salad","vegetarian","healthy"]},
+  {"id":6,"name":"Chocolate Cloud Cake","restaurant":"Sugar & Crumb","category":"Dessert · Bakery","priceINR":149,"rating":4.9,"eta":"20–30 min","diet":"vegetarian","flavors":["sweet","chocolate"],"tags":["dessert","cake","chocolate","vegetarian"]}
+]
