@@ -512,7 +512,7 @@ const server = createServer(async (request, response) => {
 });
 
 // Start server.
-server.listen(port, "127.0.0.1", () => {
+server.listen(port, "0.0.0.0", () => {
   console.log(
     `BiteBuddy is running at http://localhost:${port}`
   );
